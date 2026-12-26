@@ -166,6 +166,12 @@ const FIELDS = [
     help: 'Drop the workspace name from a title when the header above already shows it.',
   },
   {
+    key: 'space_git_status',
+    kind: 'bool',
+    fallback: true,
+    help: "Show Herdr's own ahead/behind counts after a Space's logo, while they are nonzero.",
+  },
+  {
     key: 'worktree_mark',
     kind: 'glyph',
     fallback: '\uf418',

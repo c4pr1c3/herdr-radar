@@ -260,6 +260,7 @@ exec claude "$@"
 | `machine_label` | `""` | `multi_machine` が表示する名前。空ならホスト名 |
 | `row_label` | `title` | 行の名前：`title` セッションのタイトル、`tab` タブ名、`both` 両方（旧 `show_tab = true`） |
 | `trim_group_prefix` | `true` | 見出しと同じ名前でタイトルが始まるとき、その部分を落とす |
+| `space_git_status` | `true` | Spaces 列のロゴの後ろに Herdr 自身の ahead/behind 件数を表示（0 のときは非表示） |
 | `worktree_mark` | `U+F418` | worktree 見出しのマーク（Nerd Font が必要）。空で非表示 |
 | `follow_appearance` | `true` | デスクトップのライト／ダークに合わせて Herdr のテーマを切り替え |
 | `colors.active_row_bg_light` | `#b9cdf2` | ライトテーマの選択行の背景。空ならテーマ自身の値 |
